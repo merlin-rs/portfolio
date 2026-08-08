@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MERLIN RS — AI/ML Developer & Python Programmer</title>
+    <!-- SEO Meta Tags -->
+    <meta name="description"
+        content="Portfolio of MERLIN RS, a B.Tech CSE student specializing in AI/ML at SRM Institute of Science & Technology, Chennai, seeking internship opportunities.">
+    <meta name="keywords"
+        content="MERLIN RS, Portfolio, Python Developer, AI/ML Engineer, SRM Institute, Machine Learning, Deep Learning, Chennai">
+    <meta name="author" content="MERLIN RS">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="MERLIN RS — AI/ML Developer & Python Programmer">
+    <meta property="og:description"
+        content="Python programmer specializing in Artificial Intelligence and Machine Learning at SRM IST. Seeking internship and work opportunities.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Lucide Icons (CDN) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <!-- Ambient Background Glows -->
+    <div class="glow-container">
+        <div class="glow-orb orb-1" id="orb-1"></div>
+        <div class="glow-orb orb-2" id="orb-2"></div>
+        <div class="glow-orb orb-3"></div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" id="custom-cursor"></div>
+    <div class="custom-cursor-dot" id="custom-cursor-dot"></div>
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <span class="logo-accent">&lt;</span>MERLIN<span class="logo-accent">/&gt;</span>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#experience" class="nav-link">Journey</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle menu">
+                    <i data-lucide="menu" class="menu-open"></i>
+                    <i data-lucide="x" class="menu-close hidden"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section" id="hero">
+            <div class="container hero-container">
+                <div class="hero-grid">
+                    <div class="hero-content">
+                        <span class="hero-badge reveal-item">Actively seeking AI/ML internships</span>
+                        <h1 class="hero-title reveal-item">
+                            Engineering intelligence <br>
+                            with <span class="gradient-text">Python & AI/ML</span>.
+                        </h1>
+                        <p class="hero-description reveal-item">
+                            I am MERLIN RS, a passionate Python programmer and final-year B.Tech CSE student
+                            specializing in Artificial Intelligence and Machine Learning at SRM Institute of Science &
+                            Technology, Chennai.
+                        </p>
+                        <div class="hero-ctas reveal-item">
+                            <a href="#projects" class="btn btn-primary">
+                                <span>Explore Projects</span>
+                                <i data-lucide="arrow-up-right"></i>
+                            </a>
+                            <a href="#contact" class="btn btn-tertiary">
+                                <span>Get in Touch</span>
+                            </a>
+                        </div>
+                        <div class="hero-socials reveal-item">
+                            <span class="social-label">Connect</span>
+                            <div class="social-links">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer"
+                                    aria-label="GitHub">
+                                    <i data-lucide="github"></i>
+                                </a>
+                                <a href="https://www.linkedin.com/in/merlin-rs" target="_blank"
+                                    rel="noopener noreferrer" aria-label="LinkedIn">
+                                    <i data-lucide="linkedin"></i>
+                                </a>
+                                <a href="https://twitter.com" target="_blank" rel="noopener noreferrer"
+                                    aria-label="Twitter">
+                                    <i data-lucide="twitter"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hero-image-col reveal-item">
+                        <div class="hero-image-glow"></div>
+                        <div class="hero-profile-img-wrapper">
+                            <img src="profile.png" alt="MERLIN RS" class="hero-profile-img">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-scroll-indicator">
+                <span class="mouse">
+                    <span class="wheel"></span>
+                </span>
+                <span class="scroll-text">Scroll Down</span>
+            </div>
+        </section>
+
+        <!-- Stats Counter Section -->
+        <section class="stats-section">
+            <div class="container stats-container">
+                <div class="stat-card reveal-item">
+                    <span class="stat-number">B.Tech</span>
+                    <span class="stat-label">CSE Specialization with AIML</span>
+                </div>
+                <div class="stat-card reveal-item">
+                    <span class="stat-number">10+</span>
+                    <span class="stat-label">Python & AI Projects</span>
+                </div>
+                <div class="stat-card reveal-item">
+                    <span class="stat-number">2</span>
+                    <span class="stat-label">Languages (English & Japanese)</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about-section" id="about">
+            <div class="container">
+                <div class="section-header reveal-item">
+                    <span class="section-subtitle">About Me</span>
+                    <h2 class="section-title">Solving Complex Problems with Code & AI</h2>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-text-col reveal-item">
+                        <p class="about-lead">
+                            I am a final-year B.Tech Computer Science student specializing in Artificial Intelligence
+                            and Machine Learning.
+                        </p>
+                        <p class="about-body">
+                            My primary programming language is Python. Over the course of my studies at SRM Institute of
+                            Science & Technology, Chennai, I have focused on understanding how data can be leveraged to
+                            train intelligent models that recognize patterns, process images, and predict trends.
+                        </p>
+                        <p class="about-body">
+                            In addition to my technical skills, I am fluent in English and can speak and write Japanese
+                            at a conversational level. I am currently seeking my first work or internship opportunity to
+                            apply my knowledge of machine learning architectures, statistical modeling, and Python
+                            programming in a collaborative, fast-paced environment.
+                        </p>
+                    </div>
+
+                    <div class="about-skills-col reveal-item">
+                        <div class="skills-card">
+                            <h3 class="skills-card-title">Technical Expertise</h3>
+
+                            <div class="skill-category">
+                                <h4>Core & AI/ML</h4>
+                                <div class="skill-tags">
+                                    <span class="tag">Python</span>
+                                    <span class="tag">Machine Learning</span>
+                                    <span class="tag">Deep Learning</span>
+                                    <span class="tag">Computer Vision</span>
+                                    <span class="tag">Neural Networks</span>
+                                </div>
+                            </div>
+
+                            <div class="skill-category">
+                                <h4>Libraries & Frameworks</h4>
+                                <div class="skill-tags">
+                                    <span class="tag">PyTorch</span>
+                                    <span class="tag">TensorFlow</span>
+                                    <span class="tag">Scikit-learn</span>
+                                    <span class="tag">OpenCV</span>
+                                    <span class="tag">Pandas & NumPy</span>
+                                    <span class="tag">Matplotlib / Seaborn</span>
+                                </div>
+                            </div>
+
+                            <div class="skill-category">
+                                <h4>Tools & Languages</h4>
+                                <div class="skill-tags">
+                                    <span class="tag">English (Fluent)</span>
+                                    <span class="tag">Japanese (Conversational)</span>
+                                    <span class="tag">Git / GitHub</span>
+                                    <span class="tag">Jupyter Notebooks</span>
+                                    <span class="tag">SQL / Databases</span>
+                                    <span class="tag">VS Code</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects-section" id="projects">
+            <div class="container">
+                <div class="section-header reveal-item">
+                    <span class="section-subtitle">Selected Work</span>
+                    <h2 class="section-title">Bringing ideas to life</h2>
+                </div>
+
+                <!-- Filter Controls -->
+                <div class="filter-controls reveal-item">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="python">Python & Backend</button>
+                    <button class="filter-btn" data-filter="web">Web & Frontend</button>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="projects-grid">
+                    <!-- Project 1: Gofuel -->
+                    <div class="project-card reveal-item" data-category="python">
+                        <div class="project-image-wrapper">
+                            <!-- Visual Graphic in CSS instead of placeholders -->
+                            <div class="project-graphic project-graphic-1">
+                                <div class="graphic-circle"></div>
+                                <div class="graphic-card-mock">
+                                    <div class="mock-header">
+                                        <span class="dot red"></span>
+                                        <span class="dot yellow"></span>
+                                        <span class="dot green"></span>
+                                    </div>
+                                    <div class="mock-body">
+                                        <div class="line title"></div>
+                                        <div class="line text"></div>
+                                        <div class="line text short"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="project-hover-overlay">
+                                <a href="#" class="project-link-icon" aria-label="View Project">
+                                    <i data-lucide="arrow-up-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-tags">HTML5 &bull; CSS3 &bull; React.js &bull; Python &bull;
+                                WebSockets</span>
+                            <h3 class="project-title">Gofuel</h3>
+                            <p class="project-description">
+                                A real-time fuel delivery web application. Features live location tracking of delivery
+                                partners on an interactive map with real-time status updates.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: QR Code Detection -->
+                    <div class="project-card reveal-item" data-category="python">
+                        <div class="project-image-wrapper">
+                            <div class="project-graphic project-graphic-2">
+                                <div class="graphic-wave-container">
+                                    <svg viewBox="0 0 100 30" class="graphic-wave">
+                                        <path d="M0,15 C20,5 30,25 50,15 C70,5 80,25 100,15 L100,30 L0,30 Z"
+                                            fill="rgba(99, 102, 241, 0.2)" stroke="var(--primary)" stroke-width="0.5">
+                                        </path>
+                                    </svg>
+                                </div>
+                                <div class="graphic-coin"></div>
+                            </div>
+                            <div class="project-hover-overlay">
+                                <a href="#" class="project-link-icon" aria-label="View Project">
+                                    <i data-lucide="arrow-up-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-tags">Python &bull; OpenCV &bull; PyZbar &bull; NumPy &bull;
+                                Tkinter</span>
+                            <h3 class="project-title">QR Code Detection & Decoding</h3>
+                            <p class="project-description">
+                                A computer vision desktop application that captures, isolates, and decodes multiple QR
+                                codes simultaneously from a live webcam feed.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: Lost & Found Portal -->
+                    <div class="project-card reveal-item" data-category="python">
+                        <div class="project-image-wrapper">
+                            <div class="project-graphic project-graphic-3">
+                                <div class="graphic-phone-mock">
+                                    <div class="phone-screen">
+                                        <div class="phone-status"></div>
+                                        <div class="phone-circle"></div>
+                                        <div class="phone-bar"></div>
+                                        <div class="phone-bar"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="project-hover-overlay">
+                                <a href="#" class="project-link-icon" aria-label="View Project">
+                                    <i data-lucide="arrow-up-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-tags">HTML5 &bull; CSS3 &bull; Python &bull; Flask</span>
+                            <h3 class="project-title">Lost & Found Portal</h3>
+                            <p class="project-description">
+                                A secure database portal allowing users to report, search, and claim lost items. Employs
+                                user authentication and search indexing.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Project 4: Price Comparison -->
+                    <div class="project-card reveal-item" data-category="python">
+                        <div class="project-image-wrapper">
+                            <div class="project-graphic project-graphic-4">
+                                <div class="graphic-grid-lines"></div>
+                                <div class="graphic-node node-1"></div>
+                                <div class="graphic-node node-2"></div>
+                                <div class="graphic-node node-3"></div>
+                            </div>
+                            <div class="project-hover-overlay">
+                                <a href="#" class="project-link-icon" aria-label="View Project">
+                                    <i data-lucide="arrow-up-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-tags">HTML5 &bull; CSS3 &bull; React.js &bull; Python &bull; Fetch
+                                API</span>
+                            <h3 class="project-title">E-commerce Price Comparison</h3>
+                            <p class="project-description">
+                                A dynamic comparison shopping platform that queries and parses product prices across
+                                popular e-commerce sites to find the cheapest purchasing options.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Project 5: Local Service Management Platform -->
+                    <div class="project-card reveal-item" data-category="web">
+                        <div class="project-image-wrapper">
+                            <div class="project-graphic project-graphic-1">
+                                <div class="graphic-circle"></div>
+                                <div class="graphic-card-mock">
+                                    <div class="mock-header">
+                                        <span class="dot red"></span>
+                                        <span class="dot yellow"></span>
+                                        <span class="dot green"></span>
+                                    </div>
+                                    <div class="mock-body">
+                                        <div class="line title"></div>
+                                        <div class="line text"></div>
+                                        <div class="line text short"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="project-hover-overlay">
+                                <a href="#" class="project-link-icon" aria-label="View Project">
+                                    <i data-lucide="arrow-up-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-tags">HTML5 &bull; CSS3 &bull; Tailwind CSS &bull; JavaScript</span>
+                            <h3 class="project-title">Local Service Management Platform</h3>
+                            <p class="project-description">
+                                A responsive local services directory allowing service providers to list offerings and
+                                clients to browse and book appointments through an intuitive user dashboard.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Timeline Section -->
+        <section class="experience-section" id="experience">
+            <div class="container">
+                <div class="section-header reveal-item">
+                    <span class="section-subtitle">Timeline</span>
+                    <h2 class="section-title">Academic & Skills Journey</h2>
+                </div>
+
+                <div class="timeline">
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-item reveal-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2023 - Present</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-role">B.Tech in Computer Science Engineering (AIML)</h3>
+                            <span class="timeline-company">SRM Institute of Science & Technology, Chennai</span>
+                            <p class="timeline-desc">
+                                Final-year student focusing on Artificial Intelligence, Machine Learning, Deep Learning,
+                                and Computer Vision. Gaining deep foundations in algorithms, mathematical modeling, and
+                                training neural network architectures.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2 -->
+                    <div class="timeline-item reveal-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2024 - Present</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-role">Japanese Language Studies</h3>
+                            <span class="timeline-company">Self-Guided & Language Programs</span>
+                            <p class="timeline-desc">
+                                Studying Japanese grammar, Hiragana, Katakana, and basic Kanji. Preparing for language
+                                proficiency certifications while building the ability to read, write, and converse on
+                                everyday topics.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 3 -->
+                    <div class="timeline-item reveal-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2023 - 2025</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-role">Independent Python & AI Developer</h3>
+                            <span class="timeline-company">Personal Projects & Open Source</span>
+                            <p class="timeline-desc">
+                                Built several open-source machine learning and data science projects in Python. Focused
+                                on applying theoretical neural network designs to real-world datasets in natural
+                                language processing and computer vision.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section" id="contact">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info-col reveal-item">
+                        <span class="section-subtitle">Get in Touch</span>
+                        <h2 class="contact-headline">Let's create something <span
+                                class="gradient-text">intelligent</span> together.</h2>
+                        <p class="contact-text">
+                            I am actively seeking internship or entry-level opportunities in Python programming and
+                            AI/ML development. Feel free to drop a message!
+                        </p>
+
+                        <div class="contact-details">
+                            <div class="detail-item">
+                                <div class="detail-icon"><i data-lucide="mail"></i></div>
+                                <div class="detail-content">
+                                    <span class="detail-label">Email Me</span>
+                                    <a href="mailto:merlinrs2626@gmail.com"
+                                        class="detail-value">merlinrs2626@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <div class="detail-icon"><i data-lucide="linkedin"></i></div>
+                                <div class="detail-content">
+                                    <span class="detail-label">LinkedIn</span>
+                                    <a href="https://www.linkedin.com/in/merlin-rs" target="_blank"
+                                        rel="noopener noreferrer" class="detail-value">linkedin.com/in/merlin-rs</a>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <div class="detail-icon"><i data-lucide="phone"></i></div>
+                                <div class="detail-content">
+                                    <span class="detail-label">Call Me</span>
+                                    <a href="tel:+919962266026" class="detail-value">+91 9962266026</a>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <div class="detail-icon"><i data-lucide="map-pin"></i></div>
+                                <div class="detail-content">
+                                    <span class="detail-label">Location</span>
+                                    <span class="detail-value">Chennai, India (IST)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-left">
+                <a href="#" class="logo">
+                    <span class="logo-accent">&lt;</span>MERLIN_RS<span class="logo-accent">/&gt;</span>
+                </a>
+                <p class="copyright">&copy; <span id="current-year">2026</span> MERLIN RS. All rights reserved.</p>
+            </div>
+
+            <div class="footer-right">
+                <div class="footer-socials">
+                    <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                        <i data-lucide="github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/merlin-rs" target="_blank" rel="noopener noreferrer"
+                        aria-label="LinkedIn">
+                        <i data-lucide="linkedin"></i>
+                    </a>
+                    <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+                        <i data-lucide="twitter"></i>
+                    </a>
+                </div>
+                <div class="scroll-to-top">
+                    <a href="#hero" class="btn-top" aria-label="Scroll to top">
+                        <i data-lucide="arrow-up"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS Scripts -->
+    <script src="app.js"></script>
+</body>
+
+</html>
